@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8"/>
+    <title>add courses</title>
+    <meta name="description" content="add courses">
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+    <header>
+       <h1>Add a new course</h1>
+       <p>lets add a new course to your current courses</p>
+    </header>
+<nav>
+    <a href="index.html" title="the home page">Home</a>
+    <a href="courses.html" title="the home page">My courses</a>
+    <a href="add.html" title="the home page">Add courses</a>
+    <a href="contact.html" title="how to contact us">Contact us</a>
+    
+</nav>
+<main>
+    <section>
+        <form>
+            <label>course name</label>
+            <input type="text" placeholder="enter your course name" required>
+
+            <label>instructor</label>
+            <input type="text" placeholder="enter your instructor's name" required>
+
+            <label>credit hours</label>
+            <input type="number" placeholder="enter no of credit hours" min="1" max="10" step="1" value="1" required>
+
+            <label>notes</label>
+            <input type="text" placeholder="enter any needed note(optional)">
+
+            <input type="submit" value="add course">
+            
+        
+        </form>
+    </section>
+    
+</main>
+<footer>
+    The easiest course organizer
+</footer>
+</body>
+</html>

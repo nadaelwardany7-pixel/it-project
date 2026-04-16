@@ -1,0 +1,167 @@
+body {
+    font-family:Arial;
+    margin: 0;
+    background-color: hsl(340, 100%, 97%);
+    color: hsl(0, 0%, 20%)
+}
+header {
+    background-color: hsl(339, 86%, 81%);
+    color:white; 
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+h1, h2{
+    color: hsl(338, 57%, 44%);
+    font-weight: bold;
+}
+
+h1 {
+    text-shadow: 1px 1px 3px hsla(0, 0%, 0%, 0.2);
+}
+
+h2, h3 {
+    color: hsl(338, 53%, 55%);
+}
+
+form {
+    margin-top: 15px;
+}
+
+p{
+    line-height: 1.6;
+}
+
+nav {
+    background-color: hsl(335, 86%, 91%);
+    display: grid;
+    justify-content: last baseline;
+    padding: 10px;
+}
+
+nav a {
+    color: hsl(330, 37%, 48%);
+    text-decoration: none;
+    font-weight: bold;
+    margin:  10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: hsl(336, 100%, 70%);
+}
+
+a {
+    color: hsl(342, 75%, 62%);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    margin-bottom: 20px;
+    margin: 20px auto;
+    padding: 25px;
+    background-color: hsl(0, 0%, 100%);
+    width: 65%;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px hsla(0, 0%, 0%, 0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+
+} 
+
+th{
+    background-color:hsl(339, 87%, 76%);
+    color: white;
+}
+
+th, td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid hsl(0, 0%, 93%);
+} 
+
+tr:nth-child {
+    background-color:hsl(340, 100%, 97%)
+}
+
+tr:last-child {
+    background-color: hsl(339, 86%, 81%);
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0 15px 0;
+    border: 1px solid hsl(0, 0%, 93%);
+    border-radius: 8px;
+    outline: none;
+}
+
+label {
+    font-weight: bold;
+    color:hsl(330, 100%, 35%);
+    margin-top: 10px;
+    display:block;
+}
+
+input[type="submit"]{
+    background-color: hsl(336, 100%, 70%);
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+input:focus, textarea:focus {
+    border-color:hsl(336, 100%, 70%);
+}
+
+button {
+    background-color: hsl(339, 87%, 76%);
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold; 
+    width: 25%;
+    font-size: 13px;
+}
+
+button:hover {
+    background-color: hsl(332, 72%, 65%);
+}
+
+hr {
+    border: 1px solid hsl(335, 77%, 88%);
+    margin: 20px 0;
+}
+
+footer {
+    background-color: hsl(339, 86%, 81%);
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
